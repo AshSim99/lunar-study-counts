@@ -1,13 +1,13 @@
 {
   "schema": "lunar-study-counts-v1",
   "study_id": "902178c3095fd17c4c3a588c86b003b40c073a3af52c7c4207f19a61304d2998",
-  "revision": "3712f0f7bf854ca686a3b704bbec7fd6",
-  "updated_at": "2026-12-09T17:03:24Z",
+  "revision": "d56d6ccd3a1f4ae3b18b4ff3597dfa6d",
+  "updated_at": "2026-12-11T19:04:36Z",
   "completed_counts": {
     "1": 5,
     "2": 7,
     "3": 5,
-    "4": 5,
+    "4": 6,
     "5": 5,
     "6": 6,
     "7": 5,
